@@ -1,0 +1,25 @@
+<odoo>
+    <template id="landing_page">
+        <t t-call="web.layout">
+            <div class="container mt-5">
+                <h2>Welcome <t t-esc="user.name"/></h2>
+                <p class="text-muted">Accessible Modules / Groups</p>
+
+                <div class="row">
+                    <t t-foreach="groups" t-as="g">
+                        <div class="col-md-4 mb-3">
+                            <div class="card shadow-sm">
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <t t-esc="g"/>
+                                    </h5>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </div>
+
+            </div>
+        </t>
+    </template>
+</odoo>
